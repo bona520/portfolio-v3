@@ -10,7 +10,7 @@ import ScrollToTop from "@shared/ScrollToTop";
 
 export default function App() {
   return (
-    <div className="pb-28 md:pb-0">
+    <div>
       <Navbar />
 
       {/* full-bleed hero — its own backdrop reaches the viewport edges */}

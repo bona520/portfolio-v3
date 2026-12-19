@@ -17,11 +17,11 @@ export default function Footer() {
         <footer className="relative mt-20 overflow-hidden border-t border-white/10 md:mt-24">
             {/* decorative kbach flourishes, anchored to the bottom corners */}
             <div aria-hidden className="pointer-events-none absolute inset-x-0 bottom-0 -z-10 flex justify-between text-custom-purple/[0.07]">
-                <KbachFooterHeroLeft className="h-44 w-auto md:h-64" />
-                <KbachFooterHeroRight className="h-44 w-auto md:h-64" />
+                <KbachFooterHeroLeft className="h-40 w-20 md:h-64 md:w-auto" />
+                <KbachFooterHeroRight className="h-40 w-20 md:h-64 md:w-auto" />
             </div>
 
-            <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 md:py-16 lg:px-8">
+            <div className="mx-auto max-w-7xl px-4 pt-12 pb-[calc(var(--tab-bar-bottom)+var(--tab-bar-height)+3rem)] sm:px-6 md:py-16 lg:px-8">
                 <div className="flex flex-col gap-10 md:flex-row md:items-start md:justify-between">
                     {/* identity */}
                     <div className="max-w-xs">
